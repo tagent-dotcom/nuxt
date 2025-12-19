@@ -54,6 +54,10 @@ The [`content/`](/docs/4.x/directory-structure/content) directory is enabled by 
 
 The [`modules/`](/docs/4.x/directory-structure/modules) directory is the directory that contains the local modules of the Nuxt application. Modules are used to extend the functionality of the Nuxt application.
 
+## Layers Directory
+
+The [`layers/`](/docs/4.x/directory-structure/layers) directory is the directory that contains local layers of the Nuxt application. Layers are automatically detected and registered from subdirectories within `layers/`, allowing you to extend your Nuxt application with reusable components, configurations, and utilities.
+
 ## Nuxt Files
 
 - [`nuxt.config.ts`](/docs/4.x/directory-structure/nuxt-config) file is the main configuration file for the Nuxt application.
